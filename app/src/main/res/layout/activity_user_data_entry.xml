@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="40dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="25dp"
+            android:layout_gravity="center"
+            android:src="@drawable/icon4"
+            android:contentDescription="App Logo"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Complete Your Profile"
+            android:textColor="#F5F5F5"
+            android:textSize="22sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center"/>
+
+        <!-- 10th Percentage -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginHorizontal="40dp"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et10th"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="60dp"
+                android:hint="10th Percentage"
+                android:inputType="numberDecimal"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 12th Percentage -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginHorizontal="40dp"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et12th"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="60dp"
+                android:hint="12th Percentage"
+                android:inputType="numberDecimal"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Graduation Degree -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropDegree"
+                android:layout_width="match_parent"
+                android:paddingLeft="10sp"
+                android:layout_height="wrap_content"
+                android:hint="Graduation Degree"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Branch -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropBranch"
+                android:layout_width="match_parent"
+                android:paddingLeft="10sp"
+                android:layout_height="wrap_content"
+                android:hint="Branch / Specialization"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Degree Status -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropDegreeStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="10sp"
+                android:hint="Degree Status"
+                android:inputType="none"
+                android:focusable="false"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ================= SKILLS ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Skills"
+            android:textColor="#D4AF37"
+            android:textSize="16sp"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="40dp"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropSkills"
+                android:layout_width="match_parent"
+                android:imeOptions="actionDone"
+                android:singleLine="true"
+                android:layout_height="wrap_content"
+                android:paddingLeft="10sp"
+                android:minHeight="60dp"
+                android:hint="Search &amp; Add Skills"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/skillChipGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:chipSpacing="8dp"/>
+
+        <!-- ================= INTERESTS ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Interests"
+            android:textColor="#D4AF37"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="40dp"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropInterests"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="10sp"
+                android:minHeight="60dp"
+                android:imeOptions="actionDone"
+                android:singleLine="true"
+                android:hint="Search &amp; Add Interests"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/interestChipGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:chipSpacing="8dp"/>
+
+        <!-- ================= TOOLS ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tools"
+            android:textColor="#D4AF37"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="40dp"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:endIconMode="dropdown_menu"
+            app:boxBackgroundMode="filled"
+            app:boxBackgroundColor="#1A1A1A">
+
+            <AutoCompleteTextView
+                android:id="@+id/dropTools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="60dp"
+                android:hint="Search &amp; Add Tools"
+                android:paddingLeft="10sp"
+                android:imeOptions="actionDone"
+                android:singleLine="true"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#AAAAAA"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/toolChipGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="40dp"
+            app:chipSpacing="8dp"/>
+
+        <!-- Submit -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginHorizontal="40dp"
+            android:text="Submit"
+            android:textColor="#000000"
+            app:backgroundTint="#D4AF37"
+            app:cornerRadius="14dp"/>
+
+    </LinearLayout>
+
+
+</ScrollView>
